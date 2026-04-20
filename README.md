@@ -12,17 +12,14 @@ Claude.ai is great for chatting. It is not great for searching across months of 
 
 Everything lands in your vault as plain Markdown with YAML frontmatter. Dataview-friendly. RAG-friendly. Grep-friendly.
 
-## Feature matrix
+## What it does
 
-|                                  | This tool | agoramachina/claude-exporter | withLinda/claude-project-conversations-exporter | ryanschiang/claude-export |
-|----------------------------------|-----------|------------------------------|-------------------------------------------------|---------------------------|
-| Official ZIP → Markdown          | ✅         | —                             | —                                                | ✅ (JSON only)             |
-| Daily incremental sync            | ✅         | —                             | —                                                | —                          |
-| Project custom-instructions       | ✅         | —                             | ✅                                                | —                          |
-| Project → Claude Code SKILL.md    | ✅         | —                             | —                                                | —                          |
-| Obsidian frontmatter + tags       | ✅         | —                             | —                                                | —                          |
-| Artifacts extraction              | ✅         | partial                       | —                                                | —                          |
-| Post-sync hook (indexer / RAG)    | ✅         | —                             | —                                                | —                          |
+- Parses the official Claude data-export ZIP into per-conversation Markdown with YAML frontmatter
+- Extracts artifacts (code blocks, documents) into their own files
+- Preserves project groupings when available
+- Keeps everything in sync via a daily incremental pull (sessionKey cookie)
+- Optional post-sync hook — run your own indexer, RAG pipeline, or notifier after each sync
+- Converts Claude.ai Project custom-instructions into Claude Code `SKILL.md` files, one skill per project
 
 ## Install
 
