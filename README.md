@@ -4,11 +4,11 @@ Export your entire Claude.ai workspace (chats + projects + memories) into an Obs
 
 ## Why
 
-Claude.ai is great for chatting. It is not great for searching across months of work, linking ideas, or owning your own data. This tool bridges the gap:
+I wanted my Claude.ai conversations to live alongside the rest of my notes — searchable, linkable, backed up locally. This tool puts them there.
 
 - **Phase 1** — One-shot full export from the official ZIP (`Settings → Privacy → Export data`)
-- **Phase 2** — Daily incremental sync via the undocumented `claude.ai/api` endpoints using your own sessionKey cookie
-- **Phase 3** — Convert Claude.ai Projects (custom instructions) into Claude Code SKILL.md files
+- **Phase 2** — Daily incremental sync via the `claude.ai/api` endpoints using your own sessionKey cookie
+- **Phase 3** — Convert Claude.ai Projects (custom instructions) into Claude Code `SKILL.md` files
 
 Everything lands in your vault as plain Markdown with YAML frontmatter. Dataview-friendly. RAG-friendly. Grep-friendly.
 
@@ -175,9 +175,9 @@ Other env vars:
 - **Rate limit.** Phase 2 sleeps 1.2s between requests. 500 chats ≈ 10 min on first full pull.
 - **Attachment file bytes are not downloaded.** Only metadata (filename, size, mime) is preserved in the markdown. This is a limitation of what the API returns.
 
-## Data ownership & legality
+## A note on the sessionKey approach
 
-This tool only accesses data from your own account, using your own auth cookie, via endpoints your own browser uses. That's GDPR data-portability territory. It is *not* scraping someone else's content. Don't use it against accounts that aren't yours.
+Phase 2 uses your own login cookie to call the same endpoints your browser uses — it's accessing your own data, the same way the Claude.ai web UI accesses it. Please only point it at accounts you own.
 
 ## Contributing
 
