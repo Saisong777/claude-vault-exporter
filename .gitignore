@@ -1,0 +1,30 @@
+# secrets
+.env
+*.env.local
+
+# state / output / logs
+.sync-state.json
+*.log
+/tmp-*/
+/_backup/
+/output/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editors
+.vscode/
+.idea/
+*.swp

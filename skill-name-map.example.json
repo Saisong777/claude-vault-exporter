@@ -1,0 +1,5 @@
+{
+  "_comment": "Map non-ASCII Claude.ai project names → kebab-case skill slugs. Copy this file somewhere, edit for your own projects, then run: SKILL_NAME_MAP=~/my-skill-map.json python projects_to_skills.py --from-vault",
+  "My Chinese Project 名稱": "my-project-slug",
+  "健康助理": "health-assistant"
+}
