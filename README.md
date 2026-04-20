@@ -26,7 +26,7 @@ Everything lands in your vault as plain Markdown with YAML frontmatter. Dataview
 Requires Python 3.9+.
 
 ```bash
-git clone https://github.com/pastorsai/claude-vault-exporter.git
+git clone https://github.com/Saisong777/claude-vault-exporter.git
 cd claude-vault-exporter
 pip install httpx
 ```
